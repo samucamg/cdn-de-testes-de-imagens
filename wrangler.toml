@@ -1,0 +1,18 @@
+name = "cdn-de-testes-de-imagens"
+main = "src/index.ts"
+compatibility_date = "2024-08-21"
+compatibility_flags = [ "nodejs_compat" ]
+
+[assets]
+directory = "./public"
+
+[vars]
+GITHUB_USER = "samucamg"
+GITHUB_REPO = "imagem_teste "
+GITHUB_BRANCH = "main"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cdn-de-testes-de-imagens_db"
+database_id = "d4b1681c-7c54-4607-8cee-2ce1ae1164b0"
+preview_database_id = "DB"
